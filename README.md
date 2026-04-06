@@ -1,4 +1,5 @@
 # Multilingual Argumentative Deliberation: Transcripts
 
-This repository contains the plain transcripts for the annotated argumentation corpus Multilingual Argumentative Deliberation, 
-which can be found [here](https://corpora.aifdb.org/mad).
+The plain transcripts for the corpus Multilingual Argumentative Deliberation can now be found [here](https://doi.org/10.15132/10000288).
+
+The annotated argumentation corpus itself can be found [here](https://corpora.aifdb.org/mad).
